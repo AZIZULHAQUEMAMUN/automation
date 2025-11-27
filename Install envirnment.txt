@@ -1,0 +1,15 @@
+### Step 2: *Create and Activate a Virtual Environment*
+
+bash
+python3 -m venv venv
+source venv/bin/activate
+
+
+### Step 3: *Install Selenium and WebDriver Manager*
+
+```bash
+pip install selenium webdriver-manager
+
+
+
+Website link-https://www.geeksforgeeks.org/python/selenium-python-introduction-and-installation/
